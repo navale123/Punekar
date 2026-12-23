@@ -11,8 +11,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'sharedlib',
-                    url: 'https://github.com/navale123/Punekar.git'
+                git branch: 'sharedlib', url: 'https://github.com/navale123/Punekar.git'
+                   
             }
         }
 
